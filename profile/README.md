@@ -119,7 +119,6 @@ Toolchain repositories for compilers, linters, and other development tools.
 
 | Repository | Description |
 |------------|-------------|
-| [bazel-tools-cc](https://github.com/eclipse-score/bazel-tools-cc) | Repository for clang-tidy based static code checker |
 | [bazel_cpp_toolchains](https://github.com/eclipse-score/bazel_cpp_toolchains) | Bazel C/C++ toolchain configuration repository |
 | [bazel_platforms](https://github.com/eclipse-score/bazel_platforms) | Bazel platform definitions used by S-CORE modules |
 | [ferrocene_toolchain_builder](https://github.com/eclipse-score/ferrocene_toolchain_builder) | Builder for Ferrocene artifacts |
