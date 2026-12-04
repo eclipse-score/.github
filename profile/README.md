@@ -52,7 +52,6 @@ Core S-CORE modules, libraries, and APIs.
 | [lifecycle](https://github.com/eclipse-score/lifecycle) | Repository for the lifecycle feature |
 | [logging](https://github.com/eclipse-score/logging) | Repository for logging daemon |
 | [persistency](https://github.com/eclipse-score/persistency) | Repository for persistency framework |
-| [scrample](https://github.com/eclipse-score/scrample) | Repository for example component |
 | [time](https://github.com/eclipse-score/time) | Time synchronization module |
 
 #### Incubation
@@ -167,6 +166,7 @@ Repositories that are not yet assigned to a dedicated category.
 | [.eclipsefdn](https://github.com/eclipse-score/.eclipsefdn) | Repository to host configurations related to the Eclipse Foundation. |
 | [bazel-tools-python](https://github.com/eclipse-score/bazel-tools-python) | Repository for python static code checker |
 | [dev_playground](https://github.com/eclipse-score/dev_playground) | Repository for developer tools and playground |
+| [kyron-ghsa-3x5p-454x-6cx5](https://github.com/eclipse-score/kyron-ghsa-3x5p-454x-6cx5) | (no description) |
 | [mcp-servers](https://github.com/eclipse-score/mcp-servers) | Repository for MCP servers |
 | [openssl](https://github.com/eclipse-score/openssl) | Bazelification of OpenSSL for S-CORE |
 | [score-crates](https://github.com/eclipse-score/score-crates) | Repository to provide a defined list of rust crates to be used as bzl_mods |
