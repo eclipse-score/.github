@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   daily:
-    uses: eclipse-score/cicd-workflows/.github/workflows/daily.yml@ff883cfc550bfdf775a7f988ec343d5c17595dc7 # main (2026-09-02)
+    uses: eclipse-score/cicd-workflows/.github/workflows/daily.yml@64c066ef9acfea34857b919ed8eda226e7167334 # main (2026-09-02)

@@ -8,6 +8,6 @@ on:
 
 jobs:
   common:
-    uses: eclipse-score/cicd-workflows/.github/workflows/on-pr.yml@ff883cfc550bfdf775a7f988ec343d5c17595dc7 # main (2026-09-02)
+    uses: eclipse-score/cicd-workflows/.github/workflows/on-pr.yml@64c066ef9acfea34857b919ed8eda226e7167334 # main (2026-09-02)
     permissions:
       contents: read
